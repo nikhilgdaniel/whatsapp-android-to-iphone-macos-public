@@ -1,0 +1,348 @@
+{
+  "format": "wamigrate-controlled-corpus-plan",
+  "version": 1,
+  "execution_status": "not_executed",
+  "purpose": "Future controlled native preparation and UI comparison; no schema or conversion rules.",
+  "device_actions_authorized_by_file": false,
+  "assets_status": "requirements_only_not_generated_or_captured",
+  "prerequisites": [
+    "separate controlled primary-mode test iPhone",
+    "protected verified source and pre-registration safety copy",
+    "resolve queued Android cloud-backup risk without upload",
+    "agree concrete account/device state transitions"
+  ],
+  "cases": [
+    {
+      "id": "K01",
+      "title": "Outgoing plain text",
+      "stage": "text",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K01 owner plain text"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Match owner/direction, full text, displayed time and session privately."
+      ]
+    },
+    {
+      "id": "K02",
+      "title": "Incoming plain text",
+      "stage": "text",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K02 peer plain text"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Match peer/direction, full text, displayed time and session privately."
+      ]
+    },
+    {
+      "id": "K03",
+      "title": "Unicode",
+      "stage": "text",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K03 😀 café é مرحبا हिन्दी"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Compare exact Unicode, including combining marks and RTL."
+      ]
+    },
+    {
+      "id": "K04",
+      "title": "Long and multiline text",
+      "stage": "text",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K04 first line\nsecond line; literal $() and backticks are test text."
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Prepare a long synthetic variant; verify no truncation or terminal execution."
+      ]
+    },
+    {
+      "id": "K05",
+      "title": "Image",
+      "stage": "media",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K05 image marker"
+      ],
+      "asset_requirements": [
+        "synthetic-image.png"
+      ],
+      "private_oracles": [
+        "Match original bytes/hash, metadata, thumbnail and offline preview."
+      ]
+    },
+    {
+      "id": "K06",
+      "title": "Image caption",
+      "stage": "media",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K06 synthetic caption"
+      ],
+      "asset_requirements": [
+        "synthetic-image.png"
+      ],
+      "private_oracles": [
+        "Distinguish caption from attachment and verify both after restore."
+      ]
+    },
+    {
+      "id": "K07",
+      "title": "Video",
+      "stage": "media",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K07 video marker"
+      ],
+      "asset_requirements": [
+        "synthetic-video.mp4"
+      ],
+      "private_oracles": [
+        "Check offline playback, duration/orientation and thumbnail."
+      ]
+    },
+    {
+      "id": "K08",
+      "title": "Voice note",
+      "stage": "media",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K08 voice marker"
+      ],
+      "asset_requirements": [
+        "controlled in-app voice recording"
+      ],
+      "private_oracles": [
+        "Match native type and test offline playback."
+      ]
+    },
+    {
+      "id": "K09",
+      "title": "Document",
+      "stage": "media",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K09 document marker"
+      ],
+      "asset_requirements": [
+        "synthetic-document.pdf"
+      ],
+      "private_oracles": [
+        "Compare filename/hash and offline open."
+      ]
+    },
+    {
+      "id": "K10",
+      "title": "Contact card",
+      "stage": "modern",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K10 fictional contact marker"
+      ],
+      "asset_requirements": [
+        "fictional controlled contact card"
+      ],
+      "private_oracles": [
+        "Check structured contact or explicit unsupported disposition; no real contact data in shared evidence."
+      ]
+    },
+    {
+      "id": "K11",
+      "title": "Location",
+      "stage": "modern",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K11 public-location marker"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Use an agreed public test coordinate; distinguish static/live or explicit unsupported outcome."
+      ]
+    },
+    {
+      "id": "K12",
+      "title": "Reply links",
+      "stage": "text",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K12 parent",
+        "WAMIG-K12 child reply"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Use in-app reply, then match target/sender privately; do not assume ZPARENTMESSAGE means reply."
+      ]
+    },
+    {
+      "id": "K13",
+      "title": "Starred text",
+      "stage": "text",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K13 star marker"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Star through the app; match indicator and list/search behavior before interpreting NULL flags."
+      ]
+    },
+    {
+      "id": "K14",
+      "title": "Group creation and subject",
+      "stage": "groups",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K14 group seed"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Record group/subject/creation evidence privately; never infer current membership from historical senders."
+      ]
+    },
+    {
+      "id": "K15",
+      "title": "Several group senders",
+      "stage": "groups",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K15 owner",
+        "WAMIG-K15 member-A",
+        "WAMIG-K15 member-B"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Use consenting controlled accounts; check each historical sender and namespace."
+      ]
+    },
+    {
+      "id": "K16",
+      "title": "Removed group member",
+      "stage": "groups",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K16 before removal",
+        "WAMIG-K16 after removal"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Record controlled member removal privately; keep historical authors distinct from current membership."
+      ]
+    },
+    {
+      "id": "K17",
+      "title": "Reaction state",
+      "stage": "modern",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K17 target"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Observe add/remove from controlled actors or retain explicit unsupported disposition."
+      ]
+    },
+    {
+      "id": "K18",
+      "title": "Poll state",
+      "stage": "modern",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K18 synthetic poll"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Observe options/vote changes or explicit unsupported disposition."
+      ]
+    },
+    {
+      "id": "K19",
+      "title": "Archive state",
+      "stage": "text",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K19 archive marker"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Archive through the app; observe new-message behavior on the controlled account."
+      ]
+    },
+    {
+      "id": "K20",
+      "title": "Sticker",
+      "stage": "media",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K20 sticker marker"
+      ],
+      "asset_requirements": [
+        "synthetic-sticker.webp"
+      ],
+      "private_oracles": [
+        "Match native rendering, thumbnail and offline availability."
+      ]
+    },
+    {
+      "id": "K21",
+      "title": "Ties and ordering",
+      "stage": "text",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K21 sequence A",
+        "WAMIG-K21 sequence B",
+        "WAMIG-K21 sequence C"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Cluster synthetic sends; ties are not guaranteed. Record actual raw/UI ordering privately; never edit the DB to manufacture native ties."
+      ]
+    },
+    {
+      "id": "K22",
+      "title": "Edit revoke expiry",
+      "stage": "modern",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K22 editable marker"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Observe controlled edits/revokes/expiry; no default resurrection of hidden data."
+      ]
+    },
+    {
+      "id": "K23",
+      "title": "Identity namespaces",
+      "stage": "groups",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K23 identity marker"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Only use naturally observed controlled PN/LID/device/hidden-number variants; unavailable cases remain blocked."
+      ]
+    },
+    {
+      "id": "K24",
+      "title": "System and call context",
+      "stage": "text",
+      "status": "planned",
+      "synthetic_seed_text": [
+        "WAMIG-K24 user-text marker"
+      ],
+      "asset_requirements": [],
+      "private_oracles": [
+        "Record controlled call/system notices alongside text without assuming all direction-1 rows are owner text."
+      ]
+    }
+  ]
+}

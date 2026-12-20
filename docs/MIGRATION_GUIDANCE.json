@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-20",
+  "workflow": "official_move_to_ios",
+  "pre_transfer_step_2": {
+    "title": "Prepare WhatsApp two-step verification on Android",
+    "menu": ["WhatsApp", "Settings", "Account", "Two-step verification"],
+    "credential": "Use the PIN or password offered by WhatsApp; keep it private",
+    "authenticator_app_integration_verified": false,
+    "collect_or_store_credentials": false
+  },
+  "account_verification": {
+    "follow_official_prompts": true,
+    "two_step_credential_replaces_registration_code": false,
+    "guaranteed_no_otp": false,
+    "bypass_supported": false
+  },
+  "reported_outcome": {
+    "evidence": "maintainer_report_only",
+    "move_to_ios_completed": true,
+    "manual_sms_otp_required_in_reported_run": false,
+    "exact_registration_mechanism_independently_verified": false
+  },
+  "boundaries": {
+    "move_to_ios_requires_iphone_setup": true,
+    "merge_existing_iphone_whatsapp_history_supported": false,
+    "experimental_mac_restore_validated_by_this_report": false,
+    "device_operations_authorized_by_this_file": false
+  },
+  "official_sources": [
+    "https://support.apple.com/en-us/118670",
+    "https://faq.whatsapp.com/686469079565350/",
+    "https://faq.whatsapp.com/1920866721452534/",
+    "https://faq.whatsapp.com/1278661612895630/",
+    "https://faq.whatsapp.com/506595211487528/"
+  ]
+}

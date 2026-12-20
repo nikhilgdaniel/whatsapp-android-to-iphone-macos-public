@@ -1,0 +1,1319 @@
+{
+  "retrieved_at": "2026-10-16T23:59:36.094247+00:00",
+  "repositories": [
+    {
+      "repository": "residentsummer/watoi",
+      "directory": "watoi",
+      "head": "4ede6ffdc165c986b4a3d763d114f988519da2e7",
+      "commit_count": 48,
+      "recent_commits": [
+        "4ede6ffdc165c986b4a3d763d114f988519da2e7 2022-01-03T16:54:35+03:00 fixed issue links",
+        "6848e9acb53afbf94878b9adbc63a1c3f2ea390c 2022-01-03T16:39:46+03:00 added links to user-contributed guides and tips",
+        "d848cafa21c0c4ebdc1e0ba716fb7d065a2f453c 2021-10-05T13:54:23+03:00 Merge pull request #47 from ludufre/master",
+        "9a61b9974bd85d191ca03dc5f513aad3b8618461 2021-10-01T12:42:31-03:00 Fix creation datetime",
+        "dfbe464bb349b1e42696a44955ea6395ffde22cf 2021-10-01T01:28:52-03:00 Fix empty conversations",
+        "4822edc83892938f80368b50ea2d5fbeb0ccd9ff 2021-09-19T02:01:39-03:00 Update to new format",
+        "c24ad195115b539ee9f5fdbfc51c02edc5f7f72c 2021-08-16T12:51:39+03:00 added note about full disk access",
+        "587940bbde3a4540697c93bb49de218689ab05d7 2020-12-08T19:30:33+03:00 Merge branch 'backup-editor'"
+      ],
+      "metadata": {
+        "created_at": "2017-04-26T19:09:07Z",
+        "pushed_at": "2022-01-03T13:54:36Z",
+        "archived": false,
+        "disabled": false,
+        "default_branch": "master",
+        "open_issues_count": 17,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        }
+      },
+      "metadata_error": null,
+      "issues_sample": [
+        {
+          "number": 60,
+          "title": "Everything till `ChatStorage.sqlite` replace-chats is working fine, But Whatsapp iPhone after restore gives errors on restore",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/60",
+          "created_at": "2024-04-28T19:14:27Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 53,
+          "title": "Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: ' -[NSDictionaryM setObject:forKey:]: key cannot be nil'",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/53",
+          "created_at": "2022-01-05T22:03:56Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 59,
+          "title": "Official migration from Android to iPhone is now available",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/59",
+          "created_at": "2022-06-15T16:45:42Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 31,
+          "title": "senderJID  null check needed",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/31",
+          "created_at": "2020-11-17T15:55:28Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 22,
+          "title": "Terminating app due to uncaught exception 'NSInvalidArgumentException'",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/22",
+          "created_at": "2019-11-30T03:20:41Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 55,
+          "title": "Need help with migration",
+          "state": "closed",
+          "html_url": "https://github.com/residentsummer/watoi/issues/55",
+          "created_at": "2022-02-12T18:39:04Z",
+          "closed_at": "2022-02-12T19:50:52Z",
+          "pull_request": null
+        },
+        {
+          "number": 57,
+          "title": "no such table: legacy_available_messages_view",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/57",
+          "created_at": "2022-04-24T18:26:27Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 58,
+          "title": "This NSPersistentStoreCoordinator has no persistent stores (corrupt file). It cannot perform a save operation.",
+          "state": "closed",
+          "html_url": "https://github.com/residentsummer/watoi/issues/58",
+          "created_at": "2022-05-14T10:42:33Z",
+          "closed_at": "2022-05-15T12:39:15Z",
+          "pull_request": null
+        },
+        {
+          "number": 1,
+          "title": "Media files support",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/1",
+          "created_at": "2017-05-06T13:42:39Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 56,
+          "title": "Does this still work?",
+          "state": "closed",
+          "html_url": "https://github.com/residentsummer/watoi/issues/56",
+          "created_at": "2022-04-03T13:05:00Z",
+          "closed_at": "2022-04-03T13:51:30Z",
+          "pull_request": null
+        },
+        {
+          "number": 51,
+          "title": "aborting due to \"no such table: legacy_available_messages_view\"",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/51",
+          "created_at": "2021-12-25T21:15:45Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 42,
+          "title": "unable to open database file",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/42",
+          "created_at": "2021-05-05T23:32:53Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 25,
+          "title": "Feature: migrate from ios to Android",
+          "state": "closed",
+          "html_url": "https://github.com/residentsummer/watoi/issues/25",
+          "created_at": "2020-04-18T13:54:27Z",
+          "closed_at": "2022-03-03T08:25:57Z",
+          "pull_request": null
+        },
+        {
+          "number": 9,
+          "title": "Thanks! How can I buy you a coffee/beer?",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/9",
+          "created_at": "2018-03-06T13:26:35Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 43,
+          "title": "Basic tutorial please, thank you so so much (:",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/43",
+          "created_at": "2021-05-06T16:35:58Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 50,
+          "title": "NSInvalidArgumentException key cannot be nil",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/50",
+          "created_at": "2021-11-14T22:27:49Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 32,
+          "title": "chronological order of messages in groups",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/32",
+          "created_at": "2020-11-19T12:19:58Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 36,
+          "title": "How to get an unencrypted message database from Android?",
+          "state": "closed",
+          "html_url": "https://github.com/residentsummer/watoi/issues/36",
+          "created_at": "2021-01-09T06:37:04Z",
+          "closed_at": "2022-01-03T13:53:34Z",
+          "pull_request": null
+        },
+        {
+          "number": 35,
+          "title": "Suggestion: How to get the prerequisites done?",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/35",
+          "created_at": "2021-01-06T23:39:09Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 28,
+          "title": "Where to download Whatsapp.ipa",
+          "state": "open",
+          "html_url": "https://github.com/residentsummer/watoi/issues/28",
+          "created_at": "2020-10-27T16:58:17Z",
+          "closed_at": null,
+          "pull_request": null
+        }
+      ]
+    },
+    {
+      "repository": "ElDavoo/wa-crypt-tools",
+      "directory": "wa-crypt-tools",
+      "head": "b16a805a394b8e243334f286dcf30f262e60db4f",
+      "commit_count": 466,
+      "recent_commits": [
+        "b16a805a394b8e243334f286dcf30f262e60db4f 2026-10-06T09:05:07+02:00 Move the protobuf schema to edition 2026 (#278)",
+        "e2c0282be6769898de7abd95c3f6208f11822f83 2026-09-24T22:14:03+02:00 Group Dependabot updates and bump codeql-action in lockstep",
+        "e0347db8e9a2deb5d2e1b99e61db86c8acabde71 2026-09-24T21:54:06+02:00 Bump protobuf from 7.36.0 to 7.36.2 (#269)",
+        "542cd110c2a88caa202266335590f9ac5f5af626 2026-09-24T21:53:06+02:00 Bump anthropics/claude-code-action from 1.0.210 to 1.0.231 (#274)",
+        "354bf5b0d1b4dfff03bf24c70c937c57d25d9782 2026-09-02T13:59:42+02:00 Bring the docs in line with the three numbers they quote",
+        "22e9dba0150e473a8ff4ea50df2172c77654c9f3 2026-09-02T13:59:29+02:00 Cover what the suite could reach and had not: 92.9% -> 98.6%",
+        "5a4f89c854cd1ec7ed87964128aeda05f114b532 2026-09-02T13:59:10+02:00 Fix two errors that could only report themselves as something else",
+        "1d1dcf409a69114ea7f8daa5666fceaeb3fd20fc 2026-09-02T13:59:00+02:00 Take mypy to zero, and make the zero mean something"
+      ],
+      "metadata": {
+        "created_at": "2021-05-13T16:54:04Z",
+        "pushed_at": "2026-10-13T00:34:24Z",
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "open_issues_count": 10,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        }
+      },
+      "metadata_error": null,
+      "issues_sample": [
+        {
+          "number": 280,
+          "title": "Bump the pip group across 1 directory with 2 updates",
+          "state": "open",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/280",
+          "created_at": "2026-10-13T00:34:25Z",
+          "closed_at": null,
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/280",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/280",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/280.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/280.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 276,
+          "title": "Bump the github-actions group across 1 directory with 4 updates",
+          "state": "open",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/276",
+          "created_at": "2026-09-28T08:25:59Z",
+          "closed_at": null,
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/276",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/276",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/276.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/276.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 279,
+          "title": "Bump pycryptodomex from 3.23.0 to 3.24.0 in the pip group",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/279",
+          "created_at": "2026-10-08T08:23:11Z",
+          "closed_at": "2026-10-13T00:34:16Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/279",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/279",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/279.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/279.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 245,
+          "title": "feat: show streaming decryption progress",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/245",
+          "created_at": "2026-09-01T05:41:47Z",
+          "closed_at": "2026-10-11T14:35:29Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/245",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/245",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/245.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/245.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 278,
+          "title": "Move the protobuf schema to edition 2026",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/278",
+          "created_at": "2026-10-06T06:59:17Z",
+          "closed_at": "2026-10-06T07:05:08Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/278",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/278",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/278.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/278.patch",
+            "merged_at": "2026-10-06T07:05:08Z"
+          }
+        },
+        {
+          "number": 277,
+          "title": "Drop Python 3.10, add 3.15 to the matrix",
+          "state": "open",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/277",
+          "created_at": "2026-10-04T18:28:49Z",
+          "closed_at": null,
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/277",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/277",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/277.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/277.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 20,
+          "title": "Support .mcrypt1 files",
+          "state": "open",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/issues/20",
+          "created_at": "2022-04-13T21:34:11Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 272,
+          "title": "Bump github/codeql-action/init from 4.37.9 to 4.38.1",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/272",
+          "created_at": "2026-09-21T08:25:33Z",
+          "closed_at": "2026-09-24T20:16:17Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/272",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/272",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/272.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/272.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 271,
+          "title": "Bump github/codeql-action/analyze from 4.37.9 to 4.38.1",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/271",
+          "created_at": "2026-09-21T08:24:26Z",
+          "closed_at": "2026-09-24T20:16:15Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/271",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/271",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/271.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/271.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 270,
+          "title": "Bump github/codeql-action/autobuild from 4.37.9 to 4.38.1",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/270",
+          "created_at": "2026-09-21T08:23:30Z",
+          "closed_at": "2026-09-24T20:16:12Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/270",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/270",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/270.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/270.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 275,
+          "title": "Group Dependabot updates and bump codeql-action in lockstep",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/275",
+          "created_at": "2026-09-24T20:15:10Z",
+          "closed_at": "2026-09-24T20:15:39Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/275",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/275",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/275.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/275.patch",
+            "merged_at": "2026-09-24T20:15:38Z"
+          }
+        },
+        {
+          "number": 269,
+          "title": "Bump protobuf from 7.36.0 to 7.36.2",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/269",
+          "created_at": "2026-09-21T08:23:20Z",
+          "closed_at": "2026-09-24T19:54:07Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/269",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/269",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/269.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/269.patch",
+            "merged_at": "2026-09-24T19:54:07Z"
+          }
+        },
+        {
+          "number": 274,
+          "title": "Bump anthropics/claude-code-action from 1.0.210 to 1.0.231",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/274",
+          "created_at": "2026-09-22T08:25:42Z",
+          "closed_at": "2026-09-24T19:53:07Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/274",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/274",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/274.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/274.patch",
+            "merged_at": "2026-09-24T19:53:07Z"
+          }
+        },
+        {
+          "number": 273,
+          "title": "Bump anthropics/claude-code-action from 1.0.210 to 1.0.230",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/273",
+          "created_at": "2026-09-21T08:25:37Z",
+          "closed_at": "2026-09-22T08:25:44Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/273",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/273",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/273.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/273.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 268,
+          "title": "Bump anthropics/claude-code-action from 1.0.210 to 1.0.226",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/268",
+          "created_at": "2026-09-18T08:23:30Z",
+          "closed_at": "2026-09-21T08:25:40Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/268",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/268",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/268.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/268.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 264,
+          "title": "Bump github/codeql-action/init from 4.37.9 to 4.38.0",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/264",
+          "created_at": "2026-09-14T08:26:26Z",
+          "closed_at": "2026-09-21T08:25:36Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/264",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/264",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/264.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/264.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 262,
+          "title": "Bump github/codeql-action/analyze from 4.37.9 to 4.38.0",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/262",
+          "created_at": "2026-09-14T08:24:28Z",
+          "closed_at": "2026-09-21T08:24:29Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/262",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/262",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/262.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/262.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 263,
+          "title": "Bump github/codeql-action/autobuild from 4.37.9 to 4.38.0",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/263",
+          "created_at": "2026-09-14T08:25:30Z",
+          "closed_at": "2026-09-21T08:23:33Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/263",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/263",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/263.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/263.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 257,
+          "title": "Bump protobuf from 7.36.0 to 7.36.1",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/257",
+          "created_at": "2026-09-04T08:22:44Z",
+          "closed_at": "2026-09-21T08:23:24Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/257",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/257",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/257.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/257.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 267,
+          "title": "Bump anthropics/claude-code-action from 1.0.210 to 1.0.224",
+          "state": "closed",
+          "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/267",
+          "created_at": "2026-09-17T08:23:35Z",
+          "closed_at": "2026-09-18T08:23:36Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/ElDavoo/wa-crypt-tools/pulls/267",
+            "html_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/267",
+            "diff_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/267.diff",
+            "patch_url": "https://github.com/ElDavoo/wa-crypt-tools/pull/267.patch",
+            "merged_at": null
+          }
+        }
+      ]
+    },
+    {
+      "repository": "Jalquin/whatsapp-android-ios-migration-notes",
+      "directory": "jalquin-notes",
+      "head": "2065b5ee309f91aab7490c180dfeb53dfa5051a2",
+      "commit_count": 1,
+      "recent_commits": [
+        "2065b5ee309f91aab7490c180dfeb53dfa5051a2 2026-08-23T23:36:03+02:00 Add Android to iPhone WhatsApp migration research notes"
+      ],
+      "metadata": {
+        "created_at": "2026-08-23T21:34:37Z",
+        "pushed_at": "2026-08-23T21:36:03Z",
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "open_issues_count": 0,
+        "license": null
+      },
+      "metadata_error": null,
+      "issues_sample": []
+    },
+    {
+      "repository": "MdShahnawazSheikh/whatsapp-android-to-iphone-no-reset",
+      "directory": "no-reset",
+      "head": "571f8c756e442f5cfdc102467f08acc1f6d787d9",
+      "commit_count": 1,
+      "recent_commits": [
+        "571f8c756e442f5cfdc102467f08acc1f6d787d9 2026-10-15T09:17:50+05:30 WhatsApp Android to iPhone migration without reset: scripts, patch and docs"
+      ],
+      "metadata": {
+        "created_at": "2026-10-15T03:47:51Z",
+        "pushed_at": "2026-10-15T03:47:57Z",
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        }
+      },
+      "metadata_error": null,
+      "issues_sample": []
+    },
+    {
+      "repository": "thegkops/whatsapp-android-to-iphone",
+      "directory": "thegkops",
+      "head": "f08ae4385b71922b6d444b5a906678552b5d826d",
+      "commit_count": 2,
+      "recent_commits": [
+        "f08ae4385b71922b6d444b5a906678552b5d826d 2026-06-01T19:14:39+05:30 Add .gitignore, remove cached pycache files",
+        "6f8a4ad38e540a92140a009ee396bdcaa31d6438 2026-06-01T19:14:29+05:30 Initial release: WhatsApp Android to iPhone migration tool"
+      ],
+      "metadata": {
+        "created_at": "2026-06-01T13:44:44Z",
+        "pushed_at": "2026-06-01T13:45:01Z",
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "open_issues_count": 0,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      "metadata_error": null,
+      "issues_sample": []
+    },
+    {
+      "repository": "Inzyz/whatsapp-android-to-iphone",
+      "directory": "inzyz",
+      "head": "45ccf8a4aa600420be81bd34bef9f83c5b170ce3",
+      "commit_count": 1,
+      "recent_commits": [
+        "45ccf8a4aa600420be81bd34bef9f83c5b170ce3 2026-10-01T09:47:51+00:00 Add wa2ios: offline WhatsApp transfer from Android to iPhone"
+      ],
+      "metadata": {
+        "created_at": "2026-10-01T09:52:28Z",
+        "pushed_at": "2026-10-01T09:54:07Z",
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        }
+      },
+      "metadata_error": null,
+      "issues_sample": []
+    },
+    {
+      "repository": "MobitrixTechnology/Mobitrix-WhatsAppTrans",
+      "directory": "mobitrix",
+      "head": "9bf8968b152dce7e3a78651d7bcfab2d9c641fa8",
+      "commit_count": 12,
+      "recent_commits": [
+        "9bf8968b152dce7e3a78651d7bcfab2d9c641fa8 2022-04-01T09:13:08+08:00 Add database message",
+        "238e5298bb795bd434498f56a5da66a64be896f8 2021-09-09T09:21:24+08:00 del err file",
+        "ad1ba306f4f3a4234982678345a385336aac67a3 2021-09-09T09:20:34+08:00 deal bug",
+        "ef45a98084cabcd0fd312c248d6ea384e5795ce3 2021-08-05T13:19:31+08:00 src code",
+        "21bfa7112d7f4a557d81f0e30f5d3a7a9aec7fce 2021-08-05T11:50:26+08:00 add src",
+        "41f9872cabbe60796ae3b5adbb98833ad71b8a62 2021-07-27T23:08:27+08:00 Update README.md",
+        "71ec21e71b8d535353d8ec1a0e4778ca1793eeaf 2021-07-26T10:54:32+08:00 add WhatsApp iPhone to Android",
+        "8217bbb121a8c8b1a9821daead975d4ffd51090d 2021-07-23T22:01:49+08:00 Update README.md"
+      ],
+      "metadata": {
+        "created_at": "2021-07-23T05:15:57Z",
+        "pushed_at": "2022-04-01T01:14:07Z",
+        "archived": true,
+        "disabled": false,
+        "default_branch": "main",
+        "open_issues_count": 2,
+        "license": null
+      },
+      "metadata_error": null,
+      "issues_sample": [
+        {
+          "number": 1,
+          "title": "Code Error",
+          "state": "open",
+          "html_url": "https://github.com/MobitrixTechnology/Mobitrix-WhatsAppTrans/issues/1",
+          "created_at": "2022-01-10T14:17:45Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 2,
+          "title": "whatsapp-developer.apk obsolete",
+          "state": "open",
+          "html_url": "https://github.com/MobitrixTechnology/Mobitrix-WhatsAppTrans/issues/2",
+          "created_at": "2022-01-12T20:58:37Z",
+          "closed_at": null,
+          "pull_request": null
+        }
+      ]
+    },
+    {
+      "repository": "alicin/wamove",
+      "directory": "wamove",
+      "head": "989b268cbfa2e0bc3285a45161eb23dde55ecaeb",
+      "commit_count": 5,
+      "recent_commits": [
+        "989b268cbfa2e0bc3285a45161eb23dde55ecaeb 2026-09-29T18:30:24-04:00 Stand alone: README for installing and using wamove on its own",
+        "0836632e3ec31982a20f44bef7728109d92dd9a4 2026-09-26T14:47:00-04:00 wamove: say what the restore actually does to the iPhone",
+        "2ee3933952bf74138aeb243f4416178e57b17e2f 2026-09-26T14:15:50-04:00 wamove: write media and messages the way WhatsApp on the iPhone does",
+        "354e125803c7bf8026d7ee3ec1642d58043a4b69 2026-09-26T13:55:15-04:00 wamove: skip call logs and empty messages instead of adding placeholders",
+        "b2d988cd5f711296765dc9801ea129b4279f849b 2026-09-26T13:39:15-04:00 wamove: move WhatsApp chats from Android to an iPhone that is already set up"
+      ],
+      "metadata": {
+        "created_at": "2026-09-29T22:30:25Z",
+        "pushed_at": "2026-09-29T22:30:33Z",
+        "archived": false,
+        "disabled": false,
+        "default_branch": "main",
+        "open_issues_count": 1,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        }
+      },
+      "metadata_error": null,
+      "issues_sample": [
+        {
+          "number": 1,
+          "title": "Fix active account selection and imports into empty databases",
+          "state": "open",
+          "html_url": "https://github.com/alicin/wamove/pull/1",
+          "created_at": "2026-10-07T18:05:07Z",
+          "closed_at": null,
+          "pull_request": {
+            "url": "https://api.github.com/repos/alicin/wamove/pulls/1",
+            "html_url": "https://github.com/alicin/wamove/pull/1",
+            "diff_url": "https://github.com/alicin/wamove/pull/1.diff",
+            "patch_url": "https://github.com/alicin/wamove/pull/1.patch",
+            "merged_at": null
+          }
+        }
+      ]
+    },
+    {
+      "repository": "libimobiledevice/libimobiledevice",
+      "directory": "libimobiledevice",
+      "head": "fa0f79190142bc309307967c058f89c1b36eb6b8",
+      "commit_count": 1899,
+      "recent_commits": [
+        "fa0f79190142bc309307967c058f89c1b36eb6b8 2026-06-10T09:51:55+02:00 tools/afcclient: Start in /Documents when using --documents",
+        "38a80d7ec157cdf1afb047b6ff99bbfcc166473f 2026-06-10T09:43:52+02:00 tools/afcclient: Fix `cd` handling code",
+        "5ca453f9e3950b1f24b51e4cdf255236e34254c4 2026-05-21T20:32:48+02:00 ostrace: Fix memory leak (#1677)",
+        "c4f111800d2b08d6c65ec075ad49c4a60e9e4309 2025-11-27T15:42:55+01:00 afcclient: Fix text echoing on Windows",
+        "5173265fb42adf32f20e80730d0830008a2c6889 2025-11-26T16:17:42+01:00 afcclient: Add linebreak to finalize progress of put command",
+        "ca85a1829c275635f7b2854887f6490dcb3c5e40 2025-11-25T01:02:31+01:00 afc: Improve error handling",
+        "c194db388fb7f1f65ef0a08817f26ed0e8d078b3 2025-11-24T01:30:08+01:00 endianness.h: Default to little endian",
+        "8d143c95a0ceb4e0bff3a33863349ec712662117 2025-11-02T11:14:38+08:00 libsrp6a-sha512: fix environ for Apple"
+      ],
+      "metadata": {
+        "created_at": "2013-02-13T14:33:15Z",
+        "pushed_at": "2026-06-10T07:52:18Z",
+        "archived": false,
+        "disabled": false,
+        "default_branch": "master",
+        "open_issues_count": 847,
+        "license": {
+          "key": "lgpl-2.1",
+          "name": "GNU Lesser General Public License v2.1",
+          "spdx_id": "LGPL-2.1",
+          "url": "https://api.github.com/licenses/lgpl-2.1",
+          "node_id": "MDc6TGljZW5zZTEx"
+        }
+      },
+      "metadata_error": null,
+      "issues_sample": [
+        {
+          "number": 1758,
+          "title": "iOS Encrypted Backup Recovery \u2014 Request for Technical Guidance",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1758",
+          "created_at": "2026-10-16T15:04:13Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 1723,
+          "title": "AFC session terminates after ~2-3 minutes idle on Linux Mint / Ubuntu",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1723",
+          "created_at": "2026-04-26T12:43:42Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 1544,
+          "title": "idevicebackup2 incremental backups fail because snapshot directory is not empty",
+          "state": "closed",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1544",
+          "created_at": "2024-03-23T18:42:56Z",
+          "closed_at": "2026-10-10T22:11:11Z",
+          "pull_request": null
+        },
+        {
+          "number": 1754,
+          "title": "how do i report a security vulnerability ? there is no security adversary TAB",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1754",
+          "created_at": "2026-08-18T09:30:25Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 1755,
+          "title": "idevicebackup2: populate Info.plist Product Name and IMEI 2",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/pull/1755",
+          "created_at": "2026-09-23T01:24:53Z",
+          "closed_at": null,
+          "pull_request": {
+            "url": "https://api.github.com/repos/libimobiledevice/libimobiledevice/pulls/1755",
+            "html_url": "https://github.com/libimobiledevice/libimobiledevice/pull/1755",
+            "diff_url": "https://github.com/libimobiledevice/libimobiledevice/pull/1755.diff",
+            "patch_url": "https://github.com/libimobiledevice/libimobiledevice/pull/1755.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 1757,
+          "title": "Crash fix",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/pull/1757",
+          "created_at": "2026-09-30T12:44:38Z",
+          "closed_at": null,
+          "pull_request": {
+            "url": "https://api.github.com/repos/libimobiledevice/libimobiledevice/pulls/1757",
+            "html_url": "https://github.com/libimobiledevice/libimobiledevice/pull/1757",
+            "diff_url": "https://github.com/libimobiledevice/libimobiledevice/pull/1757.diff",
+            "patch_url": "https://github.com/libimobiledevice/libimobiledevice/pull/1757.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 1639,
+          "title": "Dont know how to make backup",
+          "state": "closed",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1639",
+          "created_at": "2025-01-01T13:27:34Z",
+          "closed_at": "2026-09-24T19:11:11Z",
+          "pull_request": null
+        },
+        {
+          "number": 1736,
+          "title": "disable photos in backup",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1736",
+          "created_at": "2026-06-08T00:58:54Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 1756,
+          "title": "idevicebackup2: only elide the receiving-file path for a real terminal",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/pull/1756",
+          "created_at": "2026-09-23T01:25:04Z",
+          "closed_at": null,
+          "pull_request": {
+            "url": "https://api.github.com/repos/libimobiledevice/libimobiledevice/pulls/1756",
+            "html_url": "https://github.com/libimobiledevice/libimobiledevice/pull/1756",
+            "diff_url": "https://github.com/libimobiledevice/libimobiledevice/pull/1756.diff",
+            "patch_url": "https://github.com/libimobiledevice/libimobiledevice/pull/1756.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 1422,
+          "title": "Improve documentation on building on Debian",
+          "state": "closed",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1422",
+          "created_at": "2023-03-21T12:43:12Z",
+          "closed_at": "2026-09-04T16:43:49Z",
+          "pull_request": null
+        },
+        {
+          "number": 1348,
+          "title": "Reverse tethering possible?",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1348",
+          "created_at": "2022-08-12T07:51:03Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 1481,
+          "title": "How to set wallpaper for device?",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1481",
+          "created_at": "2023-08-08T09:54:26Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 1746,
+          "title": "iOS 27 wiping device data after restoring backup of a supervised device",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1746",
+          "created_at": "2026-08-05T12:24:16Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 1504,
+          "title": "idevicebackup2 not restoring messages iOS 15",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1504",
+          "created_at": "2023-11-06T15:59:05Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 89,
+          "title": "Devices stop showing after multiple devices are connected to Ubuntu machine",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/89",
+          "created_at": "2014-05-27T18:45:57Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 1284,
+          "title": "Question: Why did idevicesetlocation worked for the first time and not after?",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1284",
+          "created_at": "2022-03-09T07:15:13Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 1433,
+          "title": "Android build with ndk-pkg",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1433",
+          "created_at": "2023-04-15T22:13:32Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 1734,
+          "title": "Backup snapshots",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1734",
+          "created_at": "2026-06-04T12:44:39Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 1724,
+          "title": "Add support for shell tab completion",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1724",
+          "created_at": "2026-05-01T09:49:17Z",
+          "closed_at": null,
+          "pull_request": null
+        },
+        {
+          "number": 680,
+          "title": "Mobile House Arrest service fails to start with error 12 LOCKDOWN_E_MISSING_VALUE",
+          "state": "open",
+          "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/680",
+          "created_at": "2018-07-11T11:03:12Z",
+          "closed_at": null,
+          "pull_request": null
+        }
+      ]
+    },
+    {
+      "repository": "doronz88/pymobiledevice3",
+      "directory": "pymobiledevice3",
+      "head": "d1e971b6fbf84a35c7af8195e4d801f3689658c6",
+      "commit_count": 3898,
+      "recent_commits": [
+        "d1e971b6fbf84a35c7af8195e4d801f3689658c6 2026-10-16T21:37:00+03:00 Merge pull request #2041 from doronz88/pytcp-0.3.8",
+        "bb8fdb3d5196c12c25b64df275b3ce5653abee58 2026-10-16T21:29:45+03:00 build: Require pmd-pytcp 0.3.8",
+        "52a51c5c98808ad05f576a22730ca8ebaed1b1d4 2026-10-16T19:51:17+03:00 Merge pull request #2040 from doronz88/sysmontap-ur",
+        "68d3cc3376b98649dfc6e5bdadd731d4fe7fe55a 2026-10-16T19:51:09+03:00 Merge pull request #2039 from doronz88/hid-auth-warmup",
+        "ba2a27caefa19e2855d99540cddf4b302bd90541 2026-10-16T19:43:09+03:00 core_device: Wait longer for HID surfaces to authenticate in touch_session",
+        "2171e1065815f284af1cb19a79adbe1ca08c4050 2026-10-16T19:42:51+03:00 sysmontap: Emit at the sampling interval instead of every 1 ms",
+        "3168cfe0f7011cc2a19dfa04b97d2b4990c261bf 2026-10-16T19:28:33+03:00 Merge pull request #2034 from doronz88/binary-declarative",
+        "2597367bf9e1fa94600bc0a9f01cd25491448434 2026-10-15T20:13:12+03:00 binary: Drop the helpers that codecs replace"
+      ],
+      "metadata": {
+        "created_at": "2021-04-14T12:53:51Z",
+        "pushed_at": "2026-10-16T18:41:53Z",
+        "archived": false,
+        "disabled": false,
+        "default_branch": "master",
+        "open_issues_count": 32,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        }
+      },
+      "metadata_error": null,
+      "issues_sample": [
+        {
+          "number": 2038,
+          "title": "Userspace tunnel: allow choosing the delayed-ACK delay (1 ms costs ~4x host CPU on long-running streams)",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/issues/2038",
+          "created_at": "2026-10-16T15:29:09Z",
+          "closed_at": "2026-10-16T18:37:02Z",
+          "pull_request": null
+        },
+        {
+          "number": 2037,
+          "title": "Sysmontap hardcodes ur=1 ms: device emits ~2300 msgs/s and DTServiceHub uses ~20% CPU regardless of interval",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/issues/2037",
+          "created_at": "2026-10-16T15:29:07Z",
+          "closed_at": "2026-10-16T16:51:19Z",
+          "pull_request": null
+        },
+        {
+          "number": 2041,
+          "title": "build: Require pmd-pytcp 0.3.8",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2041",
+          "created_at": "2026-10-16T18:29:49Z",
+          "closed_at": "2026-10-16T18:37:01Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2041",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2041",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2041.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2041.patch",
+            "merged_at": "2026-10-16T18:37:01Z"
+          }
+        },
+        {
+          "number": 2036,
+          "title": "universal-hid-service tap drops the touch on iPhone 11: fixed 0.3 s auth warm-up in touch_session is too short",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/issues/2036",
+          "created_at": "2026-10-15T21:30:43Z",
+          "closed_at": "2026-10-16T16:51:11Z",
+          "pull_request": null
+        },
+        {
+          "number": 2035,
+          "title": "Adding DownloadAndApplyCloudConfiguration command",
+          "state": "open",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2035",
+          "created_at": "2026-10-15T21:00:19Z",
+          "closed_at": null,
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2035",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2035",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2035.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2035.patch",
+            "merged_at": null
+          }
+        },
+        {
+          "number": 2040,
+          "title": "sysmontap: Emit at the sampling interval instead of every 1 ms",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2040",
+          "created_at": "2026-10-16T16:43:53Z",
+          "closed_at": "2026-10-16T16:51:18Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2040",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2040",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2040.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2040.patch",
+            "merged_at": "2026-10-16T16:51:18Z"
+          }
+        },
+        {
+          "number": 2039,
+          "title": "core_device: Wait longer for HID surfaces to authenticate in touch_session",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2039",
+          "created_at": "2026-10-16T16:43:13Z",
+          "closed_at": "2026-10-16T16:51:10Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2039",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2039",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2039.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2039.patch",
+            "merged_at": "2026-10-16T16:51:10Z"
+          }
+        },
+        {
+          "number": 2034,
+          "title": "binary: Add composable codecs for variable-length data",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2034",
+          "created_at": "2026-10-15T17:24:38Z",
+          "closed_at": "2026-10-16T16:28:34Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2034",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2034",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2034.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2034.patch",
+            "merged_at": "2026-10-16T16:28:34Z"
+          }
+        },
+        {
+          "number": 2031,
+          "title": "treewide: Replace construct with stdlib struct parsing",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2031",
+          "created_at": "2026-10-14T10:50:01Z",
+          "closed_at": "2026-10-15T15:46:41Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2031",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2031",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2031.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2031.patch",
+            "merged_at": "2026-10-15T15:46:40Z"
+          }
+        },
+        {
+          "number": 2033,
+          "title": "core_profile_session: Make parse-live live",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2033",
+          "created_at": "2026-10-14T20:12:34Z",
+          "closed_at": "2026-10-14T20:23:53Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2033",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2033",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2033.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2033.patch",
+            "merged_at": "2026-10-14T20:23:53Z"
+          }
+        },
+        {
+          "number": 2032,
+          "title": "core_device: Add a key command for keys type cannot send",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2032",
+          "created_at": "2026-10-14T11:52:38Z",
+          "closed_at": "2026-10-14T15:34:53Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2032",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2032",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2032.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2032.patch",
+            "merged_at": "2026-10-14T15:34:53Z"
+          }
+        },
+        {
+          "number": 2030,
+          "title": "Add iPhone Duo to irecv_devices",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2030",
+          "created_at": "2026-10-14T05:45:01Z",
+          "closed_at": "2026-10-14T06:13:19Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2030",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2030",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2030.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2030.patch",
+            "merged_at": "2026-10-14T06:13:19Z"
+          }
+        },
+        {
+          "number": 2028,
+          "title": "afc: Replace the xonsh shell with a prompt_toolkit one",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2028",
+          "created_at": "2026-10-12T20:26:54Z",
+          "closed_at": "2026-10-13T05:02:34Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2028",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2028",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2028.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2028.patch",
+            "merged_at": "2026-10-13T05:02:33Z"
+          }
+        },
+        {
+          "number": 2029,
+          "title": "core_device: Let the virtual keyboard attach before `type` sends keys",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2029",
+          "created_at": "2026-10-12T21:12:51Z",
+          "closed_at": "2026-10-12T21:42:10Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2029",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2029",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2029.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2029.patch",
+            "merged_at": "2026-10-12T21:42:10Z"
+          }
+        },
+        {
+          "number": 2027,
+          "title": "serve-web: Cancel only the viewer's own tasks at shutdown",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2027",
+          "created_at": "2026-10-12T20:11:28Z",
+          "closed_at": "2026-10-12T21:20:46Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2027",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2027",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2027.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2027.patch",
+            "merged_at": "2026-10-12T21:20:46Z"
+          }
+        },
+        {
+          "number": 2026,
+          "title": "core_device: Preserve uppercase letters in keyboard typing",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2026",
+          "created_at": "2026-10-12T20:09:43Z",
+          "closed_at": "2026-10-12T21:04:46Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2026",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2026",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2026.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2026.patch",
+            "merged_at": "2026-10-12T21:04:46Z"
+          }
+        },
+        {
+          "number": 2025,
+          "title": "dvt: Print stackshot symbol offsets in hex",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2025",
+          "created_at": "2026-10-12T07:45:47Z",
+          "closed_at": "2026-10-12T07:51:14Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2025",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2025",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2025.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2025.patch",
+            "merged_at": "2026-10-12T07:51:14Z"
+          }
+        },
+        {
+          "number": 2024,
+          "title": "activity_trace_tap: Read a word with one read",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2024",
+          "created_at": "2026-10-12T07:01:42Z",
+          "closed_at": "2026-10-12T07:08:12Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2024",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2024",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2024.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2024.patch",
+            "merged_at": "2026-10-12T07:08:12Z"
+          }
+        },
+        {
+          "number": 2023,
+          "title": "dvt: Symbolicate kernel frames in core-profile-session stackshot",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2023",
+          "created_at": "2026-10-12T06:55:06Z",
+          "closed_at": "2026-10-12T06:59:53Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2023",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2023",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2023.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2023.patch",
+            "merged_at": "2026-10-12T06:59:52Z"
+          }
+        },
+        {
+          "number": 2022,
+          "title": "dvt: Print symbolicated call stacks in core-profile-session stackshot",
+          "state": "closed",
+          "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2022",
+          "created_at": "2026-10-12T06:04:00Z",
+          "closed_at": "2026-10-12T06:48:19Z",
+          "pull_request": {
+            "url": "https://api.github.com/repos/doronz88/pymobiledevice3/pulls/2022",
+            "html_url": "https://github.com/doronz88/pymobiledevice3/pull/2022",
+            "diff_url": "https://github.com/doronz88/pymobiledevice3/pull/2022.diff",
+            "patch_url": "https://github.com/doronz88/pymobiledevice3/pull/2022.patch",
+            "merged_at": "2026-10-12T06:48:19Z"
+          }
+        }
+      ]
+    },
+    {
+      "repository": "kwvg/watoi",
+      "directory": "kwvg-watoi",
+      "head": "2b63dd3dc192b763a5a374af0eabf2915803eff0",
+      "commit_count": 44,
+      "recent_commits": [
+        "2b63dd3dc192b763a5a374af0eabf2915803eff0 2021-08-21T21:01:30+05:30 Bugfix: implemented latest WA schema changes",
+        "c5755fe458f795d1602e01b2242aac45f07da05a 2021-08-21T21:01:26+05:30 extend the list of message types",
+        "c24ad195115b539ee9f5fdbfc51c02edc5f7f72c 2021-08-16T12:51:39+03:00 added note about full disk access",
+        "587940bbde3a4540697c93bb49de218689ab05d7 2020-12-08T19:30:33+03:00 Merge branch 'backup-editor'",
+        "9970a1322953ba29fdd9b75c7a64f8d33e025778 2020-12-08T19:28:03+03:00 updated instructions to use bedit.sh",
+        "926c057be322db35847ca1830c55887f841f7b32 2020-12-08T19:27:06+03:00 rename get-* to extract-* in bedit.sh",
+        "c09dead947cf9c463f938fd87b494f086ace9c8c 2020-12-08T18:42:18+03:00 added shortcuts for chatstorage manipulations",
+        "5df0d8c138b81e3967333cb756a75e6afc76f3d0 2020-12-08T17:04:31+03:00 imported bedit.sh"
+      ],
+      "metadata": {
+        "created_at": "2021-08-21T15:57:56Z",
+        "pushed_at": "2021-08-21T17:00:23Z",
+        "archived": false,
+        "disabled": false,
+        "default_branch": "master",
+        "open_issues_count": 0,
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        }
+      },
+      "metadata_error": null,
+      "issues_sample": []
+    }
+  ]
+}

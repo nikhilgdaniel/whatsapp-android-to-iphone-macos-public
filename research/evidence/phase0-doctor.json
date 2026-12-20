@@ -1,0 +1,195 @@
+{
+  "tool": "wamigrate",
+  "version": "0.0.1",
+  "report_schema": 1,
+  "generated_at": "2026-10-17T00:11:37.850366+00:00",
+  "phase": 0,
+  "host": {
+    "system": "Darwin",
+    "architecture": "arm64",
+    "python": "3.14.4",
+    "macos_version": "15.7.9",
+    "sqlite_library": "3.53.4",
+    "free_bytes": 18017067008
+  },
+  "software": {
+    "brew": "Homebrew 6.0.22",
+    "git": "git version 2.39.5 (Apple Git-154)",
+    "adb": "Android Debug Bridge version 1.0.41",
+    "sqlite3": "3.43.2 2023-10-10 13:08:14 1b37c146ee9ebb7acd0160c0ab1fd11017a419fa8a3187386ed8cb32b709aapl (64-bit)",
+    "idevice_id": "idevice_id 1.4.0",
+    "ideviceinfo": "ideviceinfo 1.4.0",
+    "idevicepair": "idevicepair 1.4.0",
+    "idevicebackup2": "idevicebackup2 1.4.0",
+    "ideviceinstaller": "ideviceinstaller 1.2.0",
+    "xcode_developer_directory": "/Library/Developer/CommandLineTools",
+    "xcode": null,
+    "wa-crypt-tools": "0.1.0",
+    "pymobiledevice3": "11.33.1"
+  },
+  "devices": {
+    "android": [],
+    "iphone": []
+  },
+  "checks": [
+    {
+      "id": "host.macos",
+      "status": "pass",
+      "message": "Darwin",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "host.macos_version",
+      "status": "pass",
+      "message": "15.7.9",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "host.architecture",
+      "status": "pass",
+      "message": "arm64",
+      "required": false,
+      "stage": "host"
+    },
+    {
+      "id": "host.python",
+      "status": "pass",
+      "message": "3.14.4",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "host.storage",
+      "status": "pass",
+      "message": "16.8 GiB available; research floor only 5.0 GiB",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "host.backup_capacity",
+      "status": "warn",
+      "message": "Full safety/working backup capacity is unverified; measure it before backup work",
+      "required": false,
+      "stage": "host"
+    },
+    {
+      "id": "software.brew",
+      "status": "pass",
+      "message": "Homebrew 6.0.22",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "software.git",
+      "status": "pass",
+      "message": "git version 2.39.5 (Apple Git-154)",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "software.adb",
+      "status": "pass",
+      "message": "Android Debug Bridge version 1.0.41",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "software.sqlite3",
+      "status": "pass",
+      "message": "3.43.2 2023-10-10 13:08:14 1b37c146ee9ebb7acd0160c0ab1fd11017a419fa8a3187386ed8cb32b709aapl (64-bit)",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "software.idevice_id",
+      "status": "pass",
+      "message": "idevice_id 1.4.0",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "software.ideviceinfo",
+      "status": "pass",
+      "message": "ideviceinfo 1.4.0",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "software.idevicepair",
+      "status": "pass",
+      "message": "idevicepair 1.4.0",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "software.idevicebackup2",
+      "status": "pass",
+      "message": "idevicebackup2 1.4.0",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "software.ideviceinstaller",
+      "status": "pass",
+      "message": "ideviceinstaller 1.2.0",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "software.ipatool",
+      "status": "warn",
+      "message": "not installed or not on PATH",
+      "required": false,
+      "stage": "host"
+    },
+    {
+      "id": "software.xcode",
+      "status": "warn",
+      "message": "Full Xcode is unavailable; needed only for the Core Data comparison experiment",
+      "required": false,
+      "stage": "host"
+    },
+    {
+      "id": "python.wa-crypt-tools",
+      "status": "pass",
+      "message": "0.1.0; import check passed",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "python.pymobiledevice3",
+      "status": "pass",
+      "message": "11.33.1; import check passed",
+      "required": true,
+      "stage": "host"
+    },
+    {
+      "id": "software.crypto_compatibility",
+      "status": "warn",
+      "message": "Installed crypto imports do not establish compatibility with the phone's backup format",
+      "required": false,
+      "stage": "host"
+    },
+    {
+      "id": "android.connection",
+      "status": "fail",
+      "message": "No Android detected; connect USB and enable debugging",
+      "required": true,
+      "stage": "android"
+    },
+    {
+      "id": "iphone.connection",
+      "status": "fail",
+      "message": "No iPhone detected over USB",
+      "required": true,
+      "stage": "iphone"
+    }
+  ],
+  "identifiers_included": false,
+  "ready_for_android_extraction": false,
+  "ready_for_restore": false,
+  "migration_compatibility": "unvalidated",
+  "phone_data_modified": false
+}

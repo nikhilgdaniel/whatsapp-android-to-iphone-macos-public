@@ -1,0 +1,36 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pytest:
+    # Apple Silicon runner, matching requirements-macos-arm64-py314.lock and the research Mac.
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Install pinned dependencies
+        run: |
+          python -m pip install -r requirements-macos-arm64-py314.lock
+          python -m pip install --no-deps .
+      - name: Dependency consistency
+        run: python -m pip check
+      - name: Tracked-source privacy check (history requires separate release review)
+        run: python scripts/check_public_privacy.py
+      - name: Tests (generated fixtures only; no phones, keys or private data)
+        run: python -m pytest -q

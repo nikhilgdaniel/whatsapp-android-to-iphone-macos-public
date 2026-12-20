@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wamigrate"
+version = "0.0.29"
+description = "Local WhatsApp migration research: authenticated source extraction and private archives"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-or-later"
+dependencies = []
+
+[project.optional-dependencies]
+research = ["wa-crypt-tools==0.1.0", "pycryptodomex==3.24.1", "pymobiledevice3==11.33.1", "cryptography==50.0.2"]
+dev = ["pytest==9.1.1", "cryptography==50.0.2"]
+
+[project.scripts]
+wamigrate = "wamigrate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

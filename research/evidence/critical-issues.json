@@ -1,0 +1,42 @@
+{
+  "alicin/wamove#1": {
+    "html_url": "https://github.com/alicin/wamove/pull/1",
+    "title": "Fix active account selection and imports into empty databases",
+    "state": "open",
+    "created_at": "2026-10-07T18:05:07Z",
+    "updated_at": "2026-10-07T18:05:07Z",
+    "body": "WhatsApp backups can contain both a legacy root `ChatStorage.sqlite` and a separate database under `data/<active-account>/`. Importing into the root database then leaves the active account unchanged. This change resolves the account from WhatsApp's shared preferences and uses its directory for the database, WAL/SHM files, and imported media in backup validation, build, and inspection. If account selection is ambiguous or points to a missing database, it stops instead of falling back to an inactive account.\n\nIt also stops inferring required numeric values from empty tables. A newly registered account has no sample messages, so the previous inference populated nullable relationships such as `ZMEDIAITEM` and `ZGROUPMEMBER` with zero, producing dangling references on ordinary text messages.\n\nValidation:\n\n- 12 tests pass, including encrypted legacy and active-account builds, preservation of the inactive root database, media placement, invalid/ambiguous account selection, and importing into an empty account.\n- `git diff --check` passes.\n- An equivalent locally prepared backup was restored to an iPhone running iOS 27; the user confirmed historical chats and media appeared. Group membership warnings remain unresolved, so this PR does not claim to fix group membership or the existing group-display issue.\n\nNative `plutil` extraction handles shared preference files containing dates outside Python's datetime range. Only the active-account field is extracted; preference files are not modified.\n\nAll test fixtures are synthetic. No phone identifiers, messages, media, backups, account preferences, or encryption keys are included.\n"
+  },
+  "libimobiledevice/libimobiledevice#1746": {
+    "html_url": "https://github.com/libimobiledevice/libimobiledevice/issues/1746",
+    "title": "iOS 27 wiping device data after restoring backup of a supervised device",
+    "state": "open",
+    "created_at": "2026-08-05T12:24:16Z",
+    "updated_at": "2026-08-28T07:20:53Z",
+    "body": "I was using it for creating and restoring backup using \n`idevicebackup2 restore --system` It was working fine on iOS < 27.0. Now if I try to backup and restore it is wiping off data in iPhone and starts as a new iPhone."
+  },
+  "residentsummer/watoi#57": {
+    "html_url": "https://github.com/residentsummer/watoi/issues/57",
+    "title": "no such table: legacy_available_messages_view",
+    "state": "open",
+    "created_at": "2022-04-24T18:26:27Z",
+    "updated_at": "2022-05-23T15:33:12Z",
+    "body": "When trying to import, with the latest version of WhatsApp, I'm getting the following error\r\n\r\n```\r\n2022-04-24 23:34:15.603 watoi[61850:16744452] Loaded 313 chat(s)\r\n2022-04-24 23:34:15.604 watoi[61850:16744452] no such table: legacy_available_messages_view\r\nfish: Job 1, 'watoi/build/Release/watoi msgst\u2026' terminated by signal SIGABRT (Abort)\r\n```"
+  },
+  "MobitrixTechnology/Mobitrix-WhatsAppTrans#1": {
+    "html_url": "https://github.com/MobitrixTechnology/Mobitrix-WhatsAppTrans/issues/1",
+    "title": "Code Error",
+    "state": "open",
+    "created_at": "2022-01-10T14:17:45Z",
+    "updated_at": "2022-12-29T10:32:12Z",
+    "body": "Hey :) I have tried the WhatsApp iPhone to Anroid Transfer but in the second step (Analyse..) I get the error: \r\nSqlite is Error \r\nFailed\r\nCan you please help me with this issue?\r\nThanks \r\nIsabell\r\n[work_20220110.log](https://github.com/MobitrixTechnology/Mobitrix-WhatsAppTrans/files/7839444/work_20220110.log)\r\n"
+  },
+  "MobitrixTechnology/Mobitrix-WhatsAppTrans#2": {
+    "html_url": "https://github.com/MobitrixTechnology/Mobitrix-WhatsAppTrans/issues/2",
+    "title": "whatsapp-developer.apk obsolete",
+    "state": "open",
+    "created_at": "2022-01-12T20:58:37Z",
+    "updated_at": "2022-07-05T17:22:48Z",
+    "body": "Hi, the app is out of date and asks to download a new version. I also tried to forge the system date to an older one"
+  }
+}
