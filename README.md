@@ -1,48 +1,79 @@
 # WhatsApp Android → iPhone Migration for macOS
 
-Public source snapshot, official-transfer guidance and an experimental local
-macOS research CLI. **No phone-to-phone migration by the Mac CLI is certified.**
+[![macOS tests](https://github.com/nikhilgdaniel/whatsapp-android-to-iphone-macos-public/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/nikhilgdaniel/whatsapp-android-to-iphone-macos-public/actions/workflows/tests.yml)
 
-## Start with the official transfer guide
+[Project history](docs/PROJECT_HISTORY.md) · [Try the CLI](#try-the-cli-offline) · [Test plan](docs/TEST_PLAN.md)
 
-Read [Android verification preparation and Move to iOS](docs/MOVE_TO_IOS.md).
-It includes **Step 2: prepare WhatsApp two-step verification on Android before
-starting the transfer**. The maintainer reports a successful Move to iOS run
-without manually entering an SMS OTP; that outcome does not promise that another
-account can skip registration verification. The WhatsApp PIN/password,
-registration code, authenticator code and Apple pairing code are different.
+> **Moving your chats today?** Start with the [official transfer guide](docs/MOVE_TO_IOS.md).
+> The experimental Mac CLI has **no verified end-to-end iPhone restore**.
 
-[Machine-readable guidance](docs/MIGRATION_GUIDANCE.json) gives AI assistants the
-same limits. Current official guidance also describes WhatsApp's in-app transfer
-route; check the actual app and linked official instructions before choosing a
-method. Move to iOS itself runs during iPhone setup.
+We set out to move WhatsApp history from Android to an already configured
+iPhone without a factory reset, root, jailbreak or cloud conversion. The Mac
+can now read an Android backup and write selected texts into a **scratch copy**
+of an iPhone database. The next question is whether WhatsApp will accept and
+display them on a primary iPhone.
 
-## What this public repository contains
+## Before using Move to iOS
 
-- Source code, generated tests, documentation and required upstream attribution.
-- A new history-free root commit using public GitHub/noreply metadata.
-- No original private Git graph, branches, PRs, issues, logs, native databases,
-  backups, keys, private reports or local environment.
+[Step 2 of the guide](docs/MOVE_TO_IOS.md#step-2--prepare-whatsapp-two-step-verification-on-android)
+covers **WhatsApp two-step verification on Android before transfer**. The
+maintainer completed one Move to iOS transfer without manually entering an
+SMS code. That outcome doesn't guarantee you can skip registration verification.
+Follow the verification prompts shown on your device.
 
-The original research repository remains private. Historical research records
-mentioned below are context, not artifacts distributed here. Read
-[public-source privacy and contribution guidance](docs/PUBLIC_RELEASE.md).
+Move to iOS runs during iPhone setup. The [guide](docs/MOVE_TO_IOS.md) also
+links to WhatsApp's in-app transfer instructions and explains how the WhatsApp
+PIN, registration code and Apple pairing code differ.
+[Machine-readable guidance](docs/MIGRATION_GUIDANCE.json) records the same limits.
 
-The CLI covers diagnostics, private source archives, semantic research, scratch
-text conversion, backup-candidate building and guarded restore preflight. It is
-experimental: research results are build-bound, and account identity, existing
-history, backup safety and native restore behavior require their own evidence.
-Official Move to iOS success does not validate the Mac database/restore path.
-No GUI, certified no-reset migration, existing-history merge or cleanup feature
-is offered as a finished product.
+## What happened in the private tests?
 
-## Continue the research
+| Research milestone | Recorded result |
+| --- | --- |
+| Development, October 17–20, 2026 | **113** distinct commits across branches · **42** merged pull requests · **14** GitHub push events |
+| Android test phone | **3** authenticated snapshots · **128** message rows in the latest · **48** chats |
+| iPhone backup | **136.9 GB** checked · **134,430** files reread after reconnecting the drive |
+| Scratch conversion | **3** test texts added with an explicit mapping · **14,052** existing messages unchanged |
+| Automated checks | **15 → 833** passing tests during development · [**848** on the public snapshot](https://github.com/nikhilgdaniel/whatsapp-android-to-iphone-macos-public/actions/runs/50587523179) |
 
-For Claude, Codex or a new maintainer, start with [HANDOFF](docs/HANDOFF.md). It records the current checkpoint, actual evidence, local artifact discovery and the next concrete task. [ROADMAP](docs/ROADMAP.md) contains the complete phased plan; [TEST_PLAN](docs/TEST_PLAN.md) lists planned cases and acceptance gates; [RESEARCH_LOG](docs/RESEARCH_LOG.md) records completed checkpoints. These files are designed to survive conversation/context limits. Real chats, backups and keys stay local.
+**The first conversion added zero messages.** Of 19 texts the parser could
+interpret, 16 had no matching chat and three were too recent to insert before
+existing history. Only after we explicitly mapped three test texts to an empty
+chat did the writer add them. The iPhone database came from a companion device.
+We never restored that copy to a phone.
 
-Historical private-lab captures completed transport/finalization; no captures or native data are distributed in this repository. [Native capture evidence](docs/NATIVE_CAPTURE.md) and the [checksum catalog](docs/BACKUP_CATALOG.md) track the separate verification gates. Whole-tree creation and independent reread completed; remount/protection and recovery gates remain. No full safety backup or device recovery is certified yet.
+[Read the experiment and daily GitHub breakdown](docs/PROJECT_HISTORY.md) for
+the backup that stopped near 100%, how we checked the replacement, and what
+remains unproven. Including December publication work, the private project
+reached **115 commits and 15 recorded push events**. GitHub counts branch
+creations and PR merges separately. The exact number of terminal push commands
+is unknown.
 
-## Start here
+## What works today?
+
+| Stage | Evidence | Limit |
+| --- | --- | --- |
+| [Extract and decrypt](docs/MILESTONE_1_RESULTS.md) | Android 16, regular WhatsApp 2.26.40.76, local crypt15 backup | One test phone. No production Android history used. |
+| [Interpret messages](docs/OBSERVATION_REBIND.md) | 19 texts classified, 108 unsupported rows retained, one possible internal marker | Self-chat identity and group senders need more evidence. |
+| [Inspect iPhone backups](docs/BACKUP_READER.md) | Read a real unencrypted companion backup and examined the WhatsApp store | [Encrypted reading](docs/ENCRYPTED_BACKUPS.md) has generated tests only. |
+| [Convert text](docs/CONVERTER_V0.md) | Direct texts can be prepended to existing chats in a copy of the observed 26.40.77 store | No general history merge, group or media migration. |
+| [Build a candidate](docs/BACKUP_BUILDER.md) | A 25.5 MB WhatsApp-only candidate passed local inspection | Acceptance by iOS and visibility in WhatsApp are unknown. |
+| [Restore and recover](docs/RESTORE.md) | Automated checks use a simulated device. A dry run refused to proceed without a phone. | **Unverified on hardware.** The execution mode can change phone data. |
+
+### Where contributors can help
+
+- **Identity** — distinguish a self-chat from a direct chat when a WhatsApp
+  identifier has no unique phone mapping. See the [identity findings](docs/OBSERVATION_REBIND.md).
+- **Groups** — build generated cases for sender attribution and former members
+  using the [controlled test plan](docs/TEST_PLAN.md). The Android sample had no groups.
+- **Verification** — extend the [failure tests](docs/TESTING.md) for ambiguous
+  stores, changed backup files and interrupted operations.
+
+A primary-mode baseline, independent recovery copy and controlled device test
+are still needed. The [roadmap](docs/ROADMAP.md) covers later work on attachments,
+larger histories, merging and a macOS GUI.
+
+## Try the CLI offline
 
 On a compatible Apple Silicon Mac with Python 3.14 available, create your own environment:
 
@@ -56,19 +87,33 @@ python -m pip install --no-deps .
 wamigrate doctor --offline --no-report
 ```
 
-Doctor checks macOS/architecture, Python/SQLite, Homebrew/Git, ADB, iPhone utilities, crypto/Apple library imports, free space, connected devices, Android WhatsApp version and backup visibility, and existing iPhone trust/app version. It does not initiate pairing or change phone data. It can start the local ADB daemon and create ordinary host-tool state. Optional Full Xcode/ipatool checks are reported for later model experiments.
+The command above skips both phones and writes no report. With device checks enabled, doctor checks macOS/architecture, Python/SQLite, Homebrew/Git, ADB, iPhone utilities, crypto/Apple library imports, free space, connected devices, Android WhatsApp version and backup visibility, and existing iPhone trust/app version. It does not initiate pairing or change phone data. It can start the local ADB daemon and create ordinary host-tool state. Optional Full Xcode/ipatool checks are reported for later model experiments.
 
 ```sh
-wamigrate doctor --offline --no-report
 wamigrate doctor --json
-wamigrate doctor --report local-check.json
+wamigrate doctor --report migration-report-local.json
 ```
 
 `migration-report.json` is private (0600), local and excluded from Git. It contains aggregate prerequisites/versions without message bodies or raw device identifiers by default. `--include-device-identifiers` opts into serial/UDID in the private report. With multiple phones, select explicitly using `--android-serial` / `--iphone-udid`. `--workspace` checks another existing storage volume; `--required-free-gib` supplies a measured budget.
 
 Exit codes: 0 = required checks requested by this invocation passed; 1 = required prerequisites missing; 2 = invocation/report error. Offline mode never establishes device readiness. `ready_for_restore` is always false.
 
-## Current source-only commands
+## Continue the research
+
+The public project started with a clean source snapshot. The original repository
+stays private. Its Git history, review threads, device backups, databases, keys
+and personal reports are excluded. Please share generated examples and aggregate
+results only. Read the [privacy checklist](docs/PUBLIC_RELEASE.md) before contributing.
+
+Start with the [handoff](docs/HANDOFF.md) and [research log](docs/RESEARCH_LOG.md).
+The [original audit](docs/RESEARCH.md) covers ten upstream projects and one
+additional fork. The [test plan](docs/TEST_PLAN.md) separates 24 controlled
+examples and 97 acceptance cases from the automated suite.
+
+<details>
+<summary>Android source commands and private local review</summary>
+
+### Android source commands
 
 ```sh
 wamigrate pull --list
@@ -86,44 +131,32 @@ wamigrate semantics work/decrypt-REPLACE_WITH_RUN_ID/msgstore.db
 
 `pull` requires an explicit full crypt15 source, verifies remote/local hashes and source stability, and keeps an owned 0400 encrypted copy under a private 0700 run directory. `decrypt` authenticates before staging any plaintext, uses a bounded second pass, validates SQLite and produces a private aggregate report. No key argument, password guessing, crypt14 private-key extraction or iPhone operation is supported. See [SOURCE_COMMANDS](docs/SOURCE_COMMANDS.md).
 
-Engine 0.0.29 tightens actual candidate scope, unknown-encryption rejection and UTC safety-date checks in the [restore preflight](docs/RESTORE.md). Engine 0.0.28 added a [guarded restore](docs/RESTORE.md) (`wamigrate restore-candidate`): a dry run by default, with strict checks and a typed confirmation, plus the Stage 3 runbook. Engine 0.0.27 added the [backup builder](docs/BACKUP_BUILDER.md): `backup extract-store` and `backup build-candidate` (a WhatsApp-only candidate backup, no restore). Engine 0.0.26 added the first scratch-only [converter](docs/CONVERTER_V0.md) (`wamigrate convert-text`), which prepends interpreted direct texts into a copy of an iPhone WhatsApp database. Engine 0.0.25 lets `backup inspect` read [encrypted iPhone backups](docs/ENCRYPTED_BACKUPS.md) with a hidden password prompt (tested on generated backups only). Engine 0.0.24 added [`rebind-observations`](docs/OBSERVATION_REBIND.md), which carries the human observations to a later snapshot when the observed rows are provably unchanged. Interpretation v1 then interprets 19 of 128 rows. Engine 0.0.23 added a read-only [combined source preview](docs/SOURCE_PREVIEW.md) (`wamigrate source-preview`) joining a verified archive and relationship bundle of the same source. Engine 0.0.22 added a [source-only relationship adapter](docs/NORMALIZED_RELATIONSHIPS.md)
-through `wamigrate normalize-relationships create` / `verify`. It consumes verified
-relationship-v1 evidence, retains the exact input bundle and adds conservative
-per-message dispositions. Independent replay passes on all three test snapshots;
-reply candidates stay structural-only/unresolved and migration eligibility stays
-zero. Existing archives, ledgers and source files are unchanged.
-
-Engine 0.0.21 adds [private source relationship records](docs/SOURCE_RELATIONSHIPS.md)
-with `wamigrate relationships create` and `verify`. Per-message star states,
-quote outcomes and capped candidate references are independently replayed against
-an exact source copy. Native three-source checks pass, original files/archives
-stay unchanged, and candidates remain structural evidence without migration
-approval. No new phone backup or key entry is needed.
-
-Engine 0.0.20 adds [read-only quote/star diagnostics](docs/ANDROID_QUOTE_STAR.md)
-to `wamigrate semantics`. Generated tests and installed CLI/API replay match the
-121/127/128-row test snapshots; the final source has one matching same-chat quote
-and one raw-star-one row. All source/archive hashes remain unchanged. No semantic,
-identity or iPhone conversion rule is promoted.
-
-**848 tests passed for the reviewed source snapshot.** CI checks the public copy independently. On 2026-10-17, our CLI also extracted, authenticated and inspected a real test-phone crypt15 backup: realme Android 16, regular WhatsApp 2.26.40.76, 121 raw message rows, 48 chat rows and 19 media rows. SQLite integrity passed with zero declared foreign-key violations. Inspection found 59 LID/phone mapping rows, one unmapped LID chat, a negative chat-reference row and 102 zero sender references; no groups were present. These are counts and unresolved semantics, not migration eligibility. The user prepared the backup offline and entered the key in the local hidden prompt. Media files, complete parsing and iPhone migration remain unvalidated. Keep encryption keys out of chat and screenshots. See [inspection findings](docs/INSPECTION.md). A [normalization dry run](docs/NORMALIZATION_PLAN.md) accounted for all 121 rows. The [private archive](docs/ARCHIVE.md) now preserves the exact source plus 121 messages, 48 chats and 589 identity rows and passes independent source/projection verification. No row is marked supported for migration until sender/self rules and message semantics are verified. A [semantic evidence audit](docs/SEMANTIC_EVIDENCE.md) now distinguishes type and sender contexts: 66 system-companion rows carry `from_me=1`. Two manual offline UI samples (sent and received code-0 text) replayed successfully against this exact snapshot. [Interpretation profile v1](docs/INTERPRETATION.md) (`wamigrate interpret`) classifies record category before direction and interprets 15 direct texts under that scoped evidence; the other 106 rows remain unsupported or sentinel. Self identity, groups and iOS behavior remain unverified. A [read-only backup reader](docs/BACKUP_READER.md) (`wamigrate backup inspect`) checks local iOS backups and locates WhatsApp's chat store; its reports hide unfamiliar filenames/domain strings and reject detected filesystem changes. The completed native capture has also been inspected read-only; verification gates remain open. Encrypted backup reading has generated-fixture coverage; native encrypted reading remains unverified. [Saved-catalog comparison](docs/BACKUP_COMPARISON.md) now compares recorded paths/digests with separate metadata counts; it does not re-read native backup bytes or prove copy protection/recovery.
-
-The native iPhone data is **companion-mode reference data**; the Android snapshot is from a **disposable test phone**. The real Android history has not been extracted, and no same-account migration pair is established. [Read-only iOS research](docs/IOS_RESEARCH.md) (`ios-inspect`) now records Core Data structure, candidate relationships and [LID/group context](docs/IOS_IDENTITY_CONTEXT.md), with all migration-readiness flags false. [Hierarchy and joint-context audits](docs/IOS_ALLOCATION_CONTEXT.md) extend those structural observations; the [conversion evidence contract](docs/CONVERSION_CONTRACT.md) defines the gates for a future writer, which remains unimplemented. [Date, field and ordering observations](docs/IOS_FIELD_ORDERING.md) and a [source-bound structural receipt](docs/IOS_EVIDENCE_PROFILE.md) extend that research without verifying insertion or display rules. [Parent/media topology](docs/IOS_TOPOLOGY.md) is now measured; [controlled-device cases](docs/CONTROLLED_DEVICE_PLAN.md) are prepared but unexecuted because no separate test iPhone is available.
-
 For optional private text review, run `wamigrate review-text DATABASE` yourself in a local Terminal and follow [SEMANTIC_EVIDENCE](docs/SEMANTIC_EVIDENCE.md). It displays private content: never run it through an agent tool or paste its transcript into chat. Share only the final result. Observations remain private and do not promote conversion rules.
 
-## Original Phase 0 session result
+</details>
 
-- Audited all ten requested repositories plus the kwvg/watoi fork used by the newer recipe; full clones retained under ignored `research/upstream/`.
-- Recorded exact upstream commits, maintenance/issue evidence, compatibility gaps and architecture decisions.
-- Installed ADB and iPhone utilities with Homebrew, created `.venv`, pinned the installed Python environment and initialized this local Git repository.
-- Implemented read-only doctor and **15 passing tests**; dependency consistency and helper imports pass.
-- Live check: Apple Silicon, macOS 15.7.9, Python 3.14.4; neither phone detected. Roughly 17 GiB free is a research budget only. Full Xcode is absent and IPA tooling is deferred.
-- No phone data, real WhatsApp database or iPhone backup was modified. No account registration, key entry, cloud upload or restore occurred.
+<details>
+<summary>Implementation milestones and technical references</summary>
 
-The major findings are active-account database selection, unsafe empty-table relationship inference in a recent converter, unresolved group behavior, differing stable/current crypto packages, and unverified iOS 27 restore behavior. The reference blog's final iCloud round trip does not satisfy the local-only requirement. No current device/version tuple is certified for migration.
+| Version | Feature |
+| --- | --- |
+| 0.0.29 | [Restore preflight](docs/RESTORE.md) checks actual candidate contents, encryption status, dates and changes during confirmation. |
+| 0.0.28 | [Guarded restore](docs/RESTORE.md) defaults to a dry run. Device recovery remains unverified. |
+| 0.0.27 | [Backup builder](docs/BACKUP_BUILDER.md) extracts the selected store and builds a separate candidate. |
+| 0.0.26 | [Scratch writer](docs/CONVERTER_V0.md) prepends older direct texts to existing chats. |
+| 0.0.25 | [Encrypted backup inspection](docs/ENCRYPTED_BACKUPS.md) uses a hidden local password prompt. |
+| 0.0.24 | [Observation checks](docs/OBSERVATION_REBIND.md) carry evidence forward only for unchanged rows and context. |
+| 0.0.23 | [Source preview](docs/SOURCE_PREVIEW.md) joins verified records from the same source. |
+| 0.0.22 | [Relationship adapter](docs/NORMALIZED_RELATIONSHIPS.md) retains unsupported and unresolved rows. |
+| 0.0.21 | [Relationship records](docs/SOURCE_RELATIONSHIPS.md) preserve star and quote evidence for independent replay. |
+| 0.0.20 | [Quote and star diagnostics](docs/ANDROID_QUOTE_STAR.md) compare the three Android snapshots. |
+| 0.0.19 | [Incremental inventory](docs/ANDROID_INCREMENTALS.md) authenticated two archives without applying deltas. |
 
-## Documentation
+Further reading covers [native capture](docs/NATIVE_CAPTURE.md), the
+[decision to reuse that backup](docs/CURRENT_BACKUP_DECISION.md), [iOS identity](docs/IOS_IDENTITY_CONTEXT.md)
+and [the original research environment](docs/ENVIRONMENT.md).
+
+### Documentation
 
 | Document | Contents |
 | --- | --- |
@@ -159,6 +192,8 @@ The major findings are active-account database selection, unsafe empty-table rel
 | [NEXT_MILESTONE](docs/NEXT_MILESTONE.md) | Source milestone evidence and next Android schema inspection plan |
 | [Research evidence](research/README.md) | Dated snapshots, cloning/reproducibility policy |
 
+</details>
+
 ## Development
 
 After changing engine source, reinstall the local package before running the installed CLI:
@@ -172,7 +207,3 @@ After changing engine source, reinstall the local package before running the ins
 To recreate host dependencies, review `scripts/setup-macos.sh` and run it with zsh. It runs host-only diagnostics. It does not install full Xcode or authenticate to Apple. Diagnostics use standard-library Python; decryption needs the pinned research dependencies. GUI, history merging and cleanup remain unimplemented. Conversion and restore commands are experimental and require their documented gates.
 
 GPL-3.0-or-later; see [LICENSE](LICENSE). Not affiliated with WhatsApp, Meta or Apple.
-
-Historical private-lab capture decision (2026-10-19): [reuse the existing backup](docs/CURRENT_BACKUP_DECISION.md), with no new phone capture. Targeted checks verify all 421 mismatching payload hashes; all 14 affected regular-WhatsApp databases pass integrity and declared-FK checks. Independent safety storage and a primary-mode test iPhone remain unavailable; conversion/restore stay blocked.
-
-[Authenticated incremental inventory](docs/ANDROID_INCREMENTALS.md) is available in 0.0.19. It accepts local crypt15 ZIP research inputs with a hidden key prompt; no archive extraction, delta application, full-database reconstruction or test-message verification is claimed. Both native ZIPs authenticated successfully. Their JSON/protobuf structure is observed, but older date candidates and absent literal test markers leave current-case capture unverified.

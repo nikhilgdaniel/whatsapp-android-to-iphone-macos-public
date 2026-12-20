@@ -1,6 +1,19 @@
 # Research handoff: start here
 
-Updated 2026-10-20 (Asia/Kolkata). This is the durable starting point for Claude, Codex or another maintainer. The roadmap is a plan, not authorization to perform every future device operation. Update this document after meaningful work so continuation does not depend on a chat transcript.
+Updated 2026-12-20. This is the durable starting point for Claude, Codex or another maintainer. The roadmap is a plan, not authorization to perform every future device operation. Update this document after meaningful work so continuation does not depend on a chat transcript.
+
+## Public research history — 2026-12-20
+
+[Project history](PROJECT_HISTORY.md) separates the private October experiments
+from the December publication and the public CI run. Use it for activity counts
+and the two conversion outcomes. The public snapshot passed [848 automated
+tests](https://github.com/nikhilgdaniel/whatsapp-android-to-iphone-macos-public/actions/runs/50587523179).
+The earlier October totals below describe their individual checkpoints.
+
+A useful next software task is a generated regression case for ambiguous
+self-chat identity when no unique phone mapping exists. Keep automatic mapping
+unresolved without corroborating evidence. No same-account primary-device test,
+in-app visibility or recovery has been demonstrated.
 
 ## Public distribution checkpoint — 2026-12-20
 

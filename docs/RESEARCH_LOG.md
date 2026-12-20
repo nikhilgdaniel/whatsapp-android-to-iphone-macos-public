@@ -627,3 +627,15 @@ No merge performed; handoff links the concrete reviewable implementation.
   standalone readers. Reviewed Python code, fixtures, pins and workflow unchanged.
 - Re-ran generated privacy/guidance checks and current plus history checks on
   this new repository before publication. No phone/backup/restore action.
+
+## 2026-12-20 — public project history and test results
+
+- Cross-checked GitHub repository activities against distinct reachable commits,
+  pull requests and workflow runs. The October testing period accounts for 14
+  push events, 113 commits and 42 merged PRs. Publication work added one push
+  event and two commits in the private project. Branch creations are separate.
+- [Project history](PROJECT_HISTORY.md) explains the initial refusal to insert
+  any texts, the explicit three-row scratch experiment and the remaining
+  primary-account and recovery requirements. Linked the public 848-test CI run.
+- Public documentation only. No imported private history, raw activity records,
+  native data access, account changes or device operations.
